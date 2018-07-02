@@ -1,10 +1,2 @@
-# installation
-
-Copy all of the project files to the directory of your choosing. 
-
-Rename the "/includes/config.template" file to “/includes/config.php” 
-
-Edit the “/includes/config.php” file with your database 
-information as the minimum settings. Additional settings can be 
-altered in the config file to hide portions of the software from 
-your users. 
+# Overview
+CharBrowser is a character viewer for EQ Emulator. Once installed on your webserver it allows your users to examine their characters keys, AAs, inventory, progression flags, skills, corpses, faction; browse the bazaar; create dynamic forum signatures that show live character data; and relocate their characters to safespots you set. 
