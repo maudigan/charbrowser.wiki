@@ -16,7 +16,7 @@ Create a navigable folder on your webserver: e.g, _MySite.com/CharBrowser/_.
 
 Download the CharBrowser project and place the files in this new directory, e.g, _MySite.com/CharBrowser/index.php_.
 
-Rename the ./include/config.template to ./include/config.php. This is the file that permits you to tell CharBrowser how to connect to your database. There are also additional configuration options covered in the Configuration section.
+Rename the ./include/config.template to ./include/config.php. This is the file that permits you to tell CharBrowser how to connect to your database. There are also additional configuration options covered in the [Configuration](https://github.com/maudigan/charbrowser/wiki/Configuration) section.
 
 You users should now be able to navigate to _MySite.com/CharBrowser/index.php_ and start using the tool.
 
