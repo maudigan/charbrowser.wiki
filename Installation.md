@@ -31,6 +31,8 @@ Now modify it with your database name, host, username and password, respectively
 	$cb_user   =   "Maudigan";
 	$cb_pass   =   "$uper$ecretPassw0rd";
 
+You can also optionally create a quest NPC to allow users to show/hide their character profile. This is detailed in the [User Permissions Section](https://github.com/maudigan/charbrowser/wiki/User-Permissions).
+
 There are also additional configuration options covered in the [Configuration Section](https://github.com/maudigan/charbrowser/wiki/Configuration).
 
 You users should now be able to navigate to _MySite.com/CharBrowser/index.php_ and start using the tool.
