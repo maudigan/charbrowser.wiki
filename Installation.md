@@ -6,7 +6,8 @@ For a quick installation, download the files and put them in a folder on your we
 
 * PHP server running PHP 5.0 or greater
 * GD Graphics Library (optional)
-* MySQL database with the [EQEmu](https://github.com/EQEmu/Server) database installed. 
+* A Database login with permissions to SELECT and UPDATE. It's recommended that you restrict permissions as much as possible. UPDATE permission can also be excluded but you will need to disable the character mover. See the [Configuration Section](https://github.com/maudigan/charbrowser/wiki/Configuration) for info on configuring the character mover.
+* A local MySQL database with the [EQEmu](https://github.com/EQEmu/Server) database installed. This can be the live database from your live EQEmu server or a clone.
 
 _Note: Databases other than MySQL are possible but it will require customzation of ./include/db.php_
 
@@ -16,7 +17,27 @@ Create a navigable folder on your webserver: e.g, _MySite.com/CharBrowser/_.
 
 Download the CharBrowser project and place the files in this new directory, e.g, _MySite.com/CharBrowser/index.php_.
 
-Rename the ./include/config.template to ./include/config.php. This is the file that permits you to tell CharBrowser how to connect to your database. There are also additional configuration options covered in the [Configuration](https://github.com/maudigan/charbrowser/wiki/Configuration) section.
+Rename the ./include/config.template to ./include/config.php. This is the file that permits you to tell CharBrowser how to connect to your database. Edit the file and find this section:
+
+`$cb_db     =   "peq";`
+
+`$cb_host   =   "localhost";`
+
+`$cb_user   =   "";`
+
+`$cb_pass   =   "";`
+
+Now modify it with your database name, host, username and password, respectively. It should look something like this:
+
+`$cb_db     =   "peq_database";`
+
+`$cb_host   =   "localhost";`
+
+`$cb_user   =   "Maudigan";`
+
+`$cb_pass   =   "$uper$ecretPassw0rd";`
+
+There are also additional configuration options covered in the [Configuration Section](https://github.com/maudigan/charbrowser/wiki/Configuration).
 
 You users should now be able to navigate to _MySite.com/CharBrowser/index.php_ and start using the tool.
 
