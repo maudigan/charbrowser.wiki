@@ -38,6 +38,6 @@ If this value is set to "0", then the default roleplay/anon profiles will be use
 
 ### Permission Determination
 
-Figuring out which permission is used can be confusing. Public and Private take precedence, followed by GM, Role Play and then Anonymous. 
+Figuring out which permission is used can be confusing. Public and Private take precedence, followed by GM, Role Players, Anonymous and then all others. This may make it clear: 
 
-![](http://mqemulator.net/images/charbrowser_permissions.png)
+![](http://mqemulator.net/images/charbrowser_permissions_new.png)
