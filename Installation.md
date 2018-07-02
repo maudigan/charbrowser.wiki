@@ -19,23 +19,17 @@ Download the CharBrowser project and place the files in this new directory, e.g,
 
 Rename the ./include/config.template to ./include/config.php. This is the file that permits you to tell CharBrowser how to connect to your database. Edit the file and find this section:
 
-`$cb_db     =   "peq";`
-
-`$cb_host   =   "localhost";`
-
-`$cb_user   =   "";`
-
-`$cb_pass   =   "";`
+	$cb_db     =   "peq";
+	$cb_host   =   "localhost";
+	$cb_user   =   "";
+	$cb_pass   =   "";
 
 Now modify it with your database name, host, username and password, respectively. It should look something like this:
 
-`$cb_db     =   "peq_database";`
-
-`$cb_host   =   "localhost";`
-
-`$cb_user   =   "Maudigan";`
-
-`$cb_pass   =   "$uper$ecretPassw0rd";`
+	$cb_db     =   "peq_database";
+	$cb_host   =   "localhost";
+	$cb_user   =   "Maudigan";
+	$cb_pass   =   "$uper$ecretPassw0rd";
 
 There are also additional configuration options covered in the [Configuration Section](https://github.com/maudigan/charbrowser/wiki/Configuration).
 
