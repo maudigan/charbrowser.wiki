@@ -1,6 +1,7 @@
 # User Permissions
 Once you've [configured](./Configuration) CharBrowser's permissions, some information, such as the bank items, may or may not be shown based on how you've configured the tool. A character can view that configuration by viewing the [settings.php](http://charbrowser.mqemulator.net/settings.php) page. They can then choose which set of permissions their character is subject to by setting their `/roleplay` or `/anon` settings while logged into the game. 
 
+### Public/Private Settings (recommended)
 There are scenarios where a character might like to be anonymous but also have their CharBrowser profile viewable. You can allow this by leveraging quest globals. There are two permission types other than Anonymous and Roleplay: Public and Private. These two profiles can be selected for a character by setting the `charbrowser_profile` quest global for that specific character.
 
 If the characters `charbrowser_profile` quest global is set to "1" the PUBLIC profile will be used, and a "2" uses the PRIVATE profile this trumps all other profile types. If the characters `charbrowser_profile` is set to any other value, or not set at all, then the default roleplay/anon/gm profiles will be used. You can manage this quest global in whatever way you like, but it's assumed you will use a quest file.
