@@ -1,5 +1,5 @@
 # Overview
-CharBrowser is a character viewer for EQ Emulator. Once installed on your webserver it allows your users to examine their characters keys, AAs, inventory, progression flags, skills, corpses, faction; browse the bazaar; create dynamic forum signatures that show live character data; and relocate their characters to safespots you set. 
+CharBrowser is a character viewer for EQ Emulator. Once [installed](./Installation#installation) and [configured](./Configuration#configuration) on your webserver it allows your users to examine their characters keys, AAs, inventory, progression flags, skills, corpses, faction; browse the bazaar; create dynamic forum signatures that show live character data; and relocate their characters to safespots you set. 
 
 
 ## Contents
