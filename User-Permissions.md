@@ -4,7 +4,7 @@ Once you've [configured](./Configuration) CharBrowser's permissions, some inform
 ### Public/Private Settings (recommended)
 There are scenarios where a character might like to be anonymous but also have their CharBrowser profile viewable. You can allow this by leveraging quest globals. There are two permission types other than Anonymous and Roleplay: Public and Private. These two profiles can be selected for a character by setting the `charbrowser_profile` quest global for that specific character.
 
-If the characters `charbrowser_profile` quest global is set to "1" the PUBLIC profile will be used, and a "2" uses the PRIVATE profile this trumps all other profile types. If the characters `charbrowser_profile` is set to any other value, or not set at all, then the default roleplay/anon/gm profiles will be used. You can manage this quest global in whatever way you like, but it's assumed you will use a quest file.
+If the characters `charbrowser_profile` quest global is set to "1" the PUBLIC profile will be used; a "2" will use the PRIVATE profile. These two profile types trump all other profile types. If the characters `charbrowser_profile` is set to any other value, or not set at all, then the default roleplay/anon/gm profiles will be used. You can manage this quest global in whatever way you like, but it's assumed you will use a quest file.
 
 It’s recommended that you use this Public/Private system but it’s not required. To do so, create a new NPC, or use an existing one and attach a quest file to it that allows the user to modify their own quest global from within the game. An example quest is below.
 
