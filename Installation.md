@@ -41,7 +41,7 @@ Now modify it with your database name, host, username and password, respectively
 
 * Review the extended configuration options covered in the [Configuration Section](./Configuration#configuration). This isn’t required, but ultimately you should review these settings to check for any player privacy concerns and to ensure the [Character Mover](./Configuration#character-mover-settings) is setup correctly for your server.
 
-* Create a quest NPC to allow users to show/hide their character profile. This is detailed in the [User Permissions Section](./User-Permissions#publicprivate-settings-recommended).
+* Create a quest NPC to allow users to show/hide their character profile. By default users can show/hide their profile with role playing and anonymous, but there is a more user friendly quest system. This is detailed in the [User Permissions Section](./User-Permissions#publicprivate-settings-recommended).
 
 ## Updating
 
