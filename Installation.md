@@ -17,7 +17,7 @@ Create a navigable folder on your webserver: e.g, _MySite.com/CharBrowser/_.
 
 Download the CharBrowser project and place the files in this new directory, e.g, _MySite.com/CharBrowser/index.php_.
 
-Rename the ./include/config.template to ./include/config.php. This is the file that permits you to tell CharBrowser how to connect to your database. Edit the file and find this section:
+Rename the _./include/config.template_ file to _./include/config.php._ This is the file that permits you to tell CharBrowser how to connect to your database. Edit the file and find this section:
 
 	$cb_db     =   "peq";
 	$cb_host   =   "localhost";
