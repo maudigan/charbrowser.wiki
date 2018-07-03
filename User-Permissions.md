@@ -41,6 +41,8 @@ If you use this Public/Private quest system it’s recommended that you make the
 	
 	}
 
+Additional information on how to implement and/or modify this quest can be found on the [Perl API](https://github.com/EQEmu/Server/wiki/Perl-API#how-perl-quests-are-loaded) section of the EQEmu wiki. The linked section describes where to place the Perl script and how to name it. Browse around on the rest of that page for additional information on writing a custom implementation. If Lua is desired instead (things are moving in that direction) there is a [Lua API](https://github.com/EQEmu/Server/wiki/Lua-API) as well.
+
 ### Permission Determination
 
 Figuring out which permission is used can be confusing. Public and Private take precedence, followed by GM, Role Players, Anonymous and then all others. This may make it clear: 
