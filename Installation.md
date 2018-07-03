@@ -19,6 +19,7 @@ _Note: Databases other than MySQL are possible but it will require customzation 
 
 * Rename the _./include/config.template_ file to _./include/config.php._ This is the file that permits you to tell CharBrowser how to connect to your database. Edit the file and find this section:
 
+
 	$cb_db     =   "peq";
 	$cb_host   =   "localhost";
 	$cb_user   =   "";
