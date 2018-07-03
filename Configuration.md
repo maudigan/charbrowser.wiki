@@ -1,5 +1,5 @@
 # Configuration
-The configuration is managed with the config file. It is in the include folder and by default it is named config.template. You rename this file to congif.php as part of the installation process. The file is written in PHP and requires some basic coding knowledge to modify. Modifications to this file are uncommon, but when installing an update you should always compare your existing config.php to the new congif.template to see if things have changed.
+The configuration is managed with the config file. It is in the include folder and by default it is named config.template. You rename this file to congif.php as part of the [installation process](https://github.com/maudigan/charbrowser/wiki/Installation). The file is written in PHP and requires some basic coding knowledge to modify. Modifications to this file are uncommon, but when installing an update you should always compare your existing config.php to the new congif.template to see if things have changed.
 
 ### Database settings
 Settings these four variables allows the CharBrowser to connect to your database. The database account should have SELECT and UPDATE privileges. UPDATE can be skipped if the Character Mover tool is disabled. You should always limit the permissions to only what is required.
