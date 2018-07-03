@@ -6,7 +6,7 @@ For a quick installation, download the files and put them in a folder on your we
 
 * PHP server running PHP 5.0 or greater
 * GD Graphics Library (optional)
-* A Database login with permissions to SELECT and UPDATE. It's recommended that you restrict permissions as much as possible. UPDATE permission can also be excluded but you will need to disable the character mover. See the [Configuration Section](https://github.com/maudigan/charbrowser/wiki/Configuration) for info on configuring the character mover.
+* A Database login with permissions to SELECT and UPDATE. It's recommended that you restrict permissions as much as possible. UPDATE permission can also be excluded but you will need to disable the character mover. See the [Configuration Section](./Configuration) for info on configuring the character mover.
 * A local MySQL database with the [EQEmu](https://github.com/EQEmu/Server) database installed. This can be the live database from your live EQEmu server or a clone.
 
 _Note: Databases other than MySQL are possible but it will require customzation of ./include/db.php_
@@ -31,9 +31,9 @@ Now modify it with your database name, host, username and password, respectively
 	$cb_user   =   "Maudigan";
 	$cb_pass   =   "$uper$ecretPassw0rd";
 
-You can also optionally create a quest NPC to allow users to show/hide their character profile. This is detailed in the [User Permissions Section](https://github.com/maudigan/charbrowser/wiki/User-Permissions).
+You can also optionally create a quest NPC to allow users to show/hide their character profile. This is detailed in the [User Permissions Section](./User-Permissions).
 
-There are also additional configuration options covered in the [Configuration Section](https://github.com/maudigan/charbrowser/wiki/Configuration).
+There are also additional configuration options covered in the [Configuration Section](./Configuration).
 
 You users should now be able to navigate to _MySite.com/CharBrowser/index.php_ and start using the tool.
 
