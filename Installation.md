@@ -21,7 +21,7 @@ _Note: Databases other than MySQL are possible but it will require customzation 
 
 * Edit _./include/config.php._ and find this section:
 
-_Note: older versions may not have the `cb_` prefix_
+_Note: Older versions may not have the `cb_` prefix._
 
 	$cb_db     =   "peq";
 	$cb_host   =   "localhost";
