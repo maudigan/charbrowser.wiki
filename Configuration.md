@@ -1,7 +1,7 @@
 # Configuration
 The configuration is managed with the config file. It is in the include folder and by default it is named config.template. You rename this file to congif.php as part of the [installation process](./Installation). The file is written in PHP and requires some basic coding knowledge to modify. Modifications to this file are uncommon, but when installing an update you should always compare your existing config.php to the new congif.template to see if things have changed.
 
-### Database settings
+### Database Settings
 Settings these four variables allows the CharBrowser to connect to your database. The database account should have SELECT and UPDATE privileges. UPDATE can be skipped if the Character Mover tool is disabled. You should always limit the permissions to only what is required.
 
 	$cb_db     =   "peq";
@@ -15,7 +15,7 @@ Settings these four variables allows the CharBrowser to connect to your database
 	$highlightgm  = 1  ;//highlight GM inventories 0=off 1=on
 	$blockbazaar  = 0  ;//disable bazaar 0=on 1=off     
    
-### Title  settings
+### Title Settings
 These govern the graphic title on the index.php page, and the page title itself. The graphic title works best when you have GD installed on your server. 
 
 	$mytitle      =    "Character Browser"; 
@@ -30,7 +30,7 @@ The following 5 settings are for the graphic title image(title.php) displayed on
 	$titlefontB    =    "1"; 
 	$titlefontsize =    "45";
 
-### Character mover settings
+### Character Mover Settings
 The character mover allows a user to basically teleport their character to a safe spot you have defined. This is used for convenience and for stuck characters. They must be logged out to use this. 
 
 These settings turns the character mover off and on, and allows you to set the locations you want them teleporting to. Set blockcharmove to "1" to disable. The rows, e.g. `'nexus'   => array( 'x' => 0, 'y' => 0, 'z' => 0 ),` take the format of `'<zone short name>'   => array( 'x' => <target x>, 'y' => <target y>, 'z' => <target z> ),` where zone short name is the zone you want the user to be able to teleport to, and target x, y and z are the coordinate set you want them sent to. To remove zones just delete the entire row of text. To add just copy and paste a new row, then modify the 4 values. The last row/zone technically doesnt need a comma at the end but it doesn't hurt and leaving it reduces the chances of messing it up in the future so make sure the row ends with a comma.
