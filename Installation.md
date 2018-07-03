@@ -2,7 +2,7 @@
 
 For a quick installation, download the files and put them in a folder on your webserver. Once in place you create the config.php file by renaming the config.template file and then following the instructions in the new config.php. That's it.
 
-### Requirements
+## Requirements
 
 * PHP server running PHP 5.0 or greater
 * GD Graphics Library (optional)
@@ -11,13 +11,13 @@ For a quick installation, download the files and put them in a folder on your we
 
 _Note: Databases other than MySQL are possible but it will require customzation of ./include/db.php_
 
-### Installation
+## Installation
 
-Create a navigable folder on your webserver: e.g, _MySite.com/CharBrowser/_.
+* Create a navigable folder on your webserver: e.g, _MySite.com/CharBrowser/_.
 
-Download the CharBrowser project and place the files in this new directory, e.g, _MySite.com/CharBrowser/index.php_.
+* Download the CharBrowser project and place the files in this new directory, e.g, _MySite.com/CharBrowser/index.php_.
 
-Rename the _./include/config.template_ file to _./include/config.php._ This is the file that permits you to tell CharBrowser how to connect to your database. Edit the file and find this section:
+*Rename the _./include/config.template_ file to _./include/config.php._ This is the file that permits you to tell CharBrowser how to connect to your database. Edit the file and find this section:
 
 	$cb_db     =   "peq";
 	$cb_host   =   "localhost";
@@ -31,12 +31,14 @@ Now modify it with your database name, host, username and password, respectively
 	$cb_user   =   "Maudigan";
 	$cb_pass   =   "$uper$ecretPassw0rd";
 
-You can also optionally create a quest NPC to allow users to show/hide their character profile. This is detailed in the [User Permissions Section](./User-Permissions).
+*Your users should now be able to navigate to _MySite.com/CharBrowser/index.php_ and start using the tool.
 
-There are also additional configuration options covered in the [Configuration Section](./Configuration), but isn’t required to get started. Ultimately you should review these settings to check for any player privacy concerns.
+### Optional Installation Steps (recommended)
 
-Your users should now be able to navigate to _MySite.com/CharBrowser/index.php_ and start using the tool.
+* Review the extended configuration options covered in the [Configuration Section](./Configuration). This isn’t required, but ultimately you should review these settings to check for any player privacy concerns and to ensure the [Character Mover](./Configuration#character-mover-settings) is setup correctly for your server.
 
-### Update
+* Create a quest NPC to allow users to show/hide their character profile. This is detailed in the [User Permissions Section](./User-Permissions#publicprivate-settings-recommended).
+
+## Updating
 
 Updating the tool is simple. You just do a git to the target directory, or paste the new files over the old files. The config file from GitHub will have a .template extension so it won't overwrite your customized config.php. Occasionally options in the config file _will_ change, so ideally you would recreate the file each time from the template. I try to keep that in mind and not make modifications that will mess things up if you skip that step.
