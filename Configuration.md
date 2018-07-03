@@ -46,7 +46,7 @@ These settings turns the character mover off and on, and allows you to set the l
 ### User Permissions
 User permissions determine if a users information is shared publicly based of of how they've setup their character via `/role`, `/anon` or optionally a quest NPC. There are 6 profile types: PUBLIC, PRIVATE, GM, ROLEPLAY, ANON and ALL. They are set in descending order of precedence. Additional information on how users can interact with this system, how permissions are determined and how to setup the Quest NPC can be found in the [User Permissions Section](https://github.com/maudigan/charbrowser/wiki/User-Permissions) .
 
-You cannot add/remove permission rows in this section (like you can with the character mover). These profile types are static and would require greater modification to the code to add new profile types. What you see is what you get.
+You cannot add/remove permission rows in this section (like you can with the character mover). These profile types are static and would require greater modification to the code to add new profile types. You can only change the 1’s and 0’s, otherwise what you see is what you get.
 
 The profile type starts with a row like this: `'ALL' => array(` and ends when the next profile type starts. Within the profile type there are individual options that represent various option aspects of the CharBrowser, e.g., `'inventory'         => 0,` determines if the inventory is visible for the profile under which you find it. A "0" allows the item to be visible, "1" hides the item from public view.
 
