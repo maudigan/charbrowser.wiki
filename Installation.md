@@ -17,7 +17,7 @@ _Note: Databases other than MySQL are possible but it will require customzation 
 
 * Download the CharBrowser project and place the files in this new directory, e.g, _MySite.com/CharBrowser/index.php_.
 
-*Rename the _./include/config.template_ file to _./include/config.php._ This is the file that permits you to tell CharBrowser how to connect to your database. Edit the file and find this section:
+* Rename the _./include/config.template_ file to _./include/config.php._ This is the file that permits you to tell CharBrowser how to connect to your database. Edit the file and find this section:
 
 	$cb_db     =   "peq";
 	$cb_host   =   "localhost";
@@ -31,7 +31,7 @@ Now modify it with your database name, host, username and password, respectively
 	$cb_user   =   "Maudigan";
 	$cb_pass   =   "$uper$ecretPassw0rd";
 
-*Your users should now be able to navigate to _MySite.com/CharBrowser/index.php_ and start using the tool.
+* Your users should now be able to navigate to _MySite.com/CharBrowser/index.php_ and start using the tool.
 
 ### Optional Installation Steps (recommended)
 
