@@ -5,7 +5,7 @@ There are scenarios where a character might like to be anonymous but also have t
 
 If this value is set to "0", then the default roleplay/anon profiles will be used. If the quest global is set to "1" the public profile will be used, and a "2" uses the private profile. You can manage this quest global in whatever way you like, but it's assumed you will use a quest file.
 
-### Example Permission Quest
+### Example Permission Quest (perl)
 
 	sub EVENT_SAY 
 	{ 
