@@ -4,9 +4,9 @@ CharBrowser is a character viewer for EQ Emulator. Once installed on your webser
 
 ## Contents
 
-* [Installation](./Installation)
-* [Configuration](./Configuration)
-* [User Permissions](./User-Permissions)
+* [Installation](./Installation#installation)
+* [Configuration](./Configuration#configuration)
+* [User Permissions](./User-Permissions#user-pemissions)
 
 ## Example 
 <p align="center">
