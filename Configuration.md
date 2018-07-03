@@ -30,7 +30,7 @@ The following 5 settings are for the graphic title image(title.php) displayed on
 	$titlefontB    =    "1"; 
 	$titlefontsize =    "45";
 
-
+<a name="charmoveconfig"></a>
 ### Character mover settings
 The character mover allows a user to basically teleport their character to a safe spot you have defined. This is used for convenience and for stuck characters. They must be logged out to use this. 
 
