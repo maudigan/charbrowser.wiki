@@ -45,4 +45,8 @@ Now modify it with your database name, host, username and password, respectively
 
 ## Updating
 
-Updating the tool is simple. You just do a git to the target directory, or paste the new files over the old files. The config file from GitHub will have a .template extension so it won't overwrite your customized config.php. Occasionally options in the config file _will_ change, so ideally you would recreate the file each time from the template. I try to keep that in mind and not make modifications that will mess things up if you skip that step.
+Updating the tool is typically a single step that’s easily automated. You just do a git to the target directory, or paste the new files over the old files. The config file from GitHub will have a .template extension so it won't overwrite your customized config.php. 
+
+Care should be take as occasionally options in the config file _will_ change, so ideally you would recreate the file each time from the template. I try to keep that in mind and not make modifications that will mess things up if you skip that step.
+
+**You should always test each page after an update to ensure functionality hasn’t been effected.**
