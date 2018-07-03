@@ -43,7 +43,7 @@ These settings turns the character mover off and on, and allows you to set the l
 
 
 ### User Permissions
-User permissions determine if a users information is shared publicly based of of how they've setup their character via `/role`, `/anon` or optionally a quest NPC. There are 6 profile types: PUBLIC, PRIVATE, GM, ROLEPLAY, ANON and ALL. They are set in descending order of precedence. Additional information on how users can interact with this system, how the profile type for each character is determined and how to setup the Quest NPC can be found in the [User Permissions Section](./User-Permissions) .
+User permissions determine if a users information is shared publicly based of of how they've setup their character via `/role`, `/anon` or optionally a quest NPC. There are 6 profile types: PUBLIC, PRIVATE, GM, ROLEPLAY, ANON and ALL. They are set in descending order of precedence. Additional information on how users can interact with this system, how the profile type for each character is determined and how to setup the Quest NPC can be found in the [User Permissions Section](./User-Permissions#user-permissions) .
 
 You cannot add/remove permission rows in this section (like you can with the character mover). These profile types are static and would require greater modification to the code to add new profile types. You can only change the 1’s and 0’s, otherwise what you see is what you get.
 
