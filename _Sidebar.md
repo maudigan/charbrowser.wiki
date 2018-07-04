@@ -1,7 +1,7 @@
 * [Overview](../#overview)
-* [Installation](/Installation#installation)
-* [Configuration](i/Configuration#configuration)
-* [User Permissions](/User-Permissions#user-permissions)
+* [Installation](./Installation#installation)
+* [Configuration](./Configuration#configuration)
+* [User Permissions](./User-Permissions#user-permissions)
 
 ***
 
