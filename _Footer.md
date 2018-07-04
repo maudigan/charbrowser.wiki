@@ -2,7 +2,7 @@
 
 Live Demo: http://charbrowser.mqemulator.net/
 
-Project forums: http://mqemulator.net/forum2/index.php
+Project forums: http://mqemulator.net/forum2/viewforum.php?f=20
 
 Contact me: mqemulator@gmail.com
 
