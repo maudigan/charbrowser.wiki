@@ -7,3 +7,4 @@
 ***
 
 * [Demo Site](http://charbrowser.mqemulator.net/)
+* [Project Forums (help)](http://mqemulator.net/forum2/index.php)
