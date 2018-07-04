@@ -22,7 +22,7 @@ CharBrowser is a character viewer for EQ Emulator. Once [installed](./Installati
    </b>
 </p>
 
-## Example 
+## Live Demonstration
 <p align="center">
    <b>
       <a href='http://charbrowser.mqemulator.net/index.php?page=character&char=Athrogate'>
