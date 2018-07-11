@@ -6,7 +6,7 @@ CharBrowser is a character viewer for EQ Emulator. Once [installed](./Installati
   * Inventory & Bank
   * Quest Progression Flags
   * Skills
-  * Corpse info an location
+  * Corpse info and location
   * Factions, including breakdown
 * Browse the Bazaar as if in-game
 * Move their characters to zones and safe spots you define
