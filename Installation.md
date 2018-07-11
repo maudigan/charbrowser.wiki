@@ -7,7 +7,7 @@ For a quick installation, download the files and put them in a folder on your we
 * PHP server running PHP 5.0 or greater
 * GD Graphics Library (optional but recommended)
 * A Database login with permissions to SELECT and UPDATE. It's recommended that you restrict permissions as much as possible. UPDATE permission can also be excluded but you will need to disable the character mover. See the [Configuration Section](./Configuration#character-mover-settings) for info on configuring the character mover.
-* A local MySQL database with the [PEQ](https://github.com/EQEmu/Server) or a custom database installed. This can be the live database from your live EQEmu server or a clone. A clone would require periodic updates.
+* A MySQL database with the [PEQ](https://github.com/EQEmu/Server) or a custom database installed. This can be the live database from your live EQEmu server or a clone. A clone would require periodic updates.
 
 _Note: Databases other than MySQL are possible but it will require customzation of ./include/db.php_
 
