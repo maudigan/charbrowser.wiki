@@ -35,7 +35,7 @@ The valid values for 'page' are all the php script names in the root directory, 
 
 With this functionality you can now create your own PHP script, in another directory, and within it, do an include for charbrowsers index.php and all the charbrowser functionality will be available in your script:
 
-	include('magelo/index.php');
+	include('charbrowser/index.php');
 
 ### CSS/Image locator
 
