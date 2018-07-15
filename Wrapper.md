@@ -19,7 +19,11 @@ This is the demo charbrowser wrapped in the MQEmulator.net header/footer.
 
 ## Implementation
 
-You [install](./Installation#installation) the same way as you would for a standard implementation. In fact, the users can simultaneously access the installation directy, with its native header and footer, while also being able to visit your wrapper script. E.G., they could visit http://mysite.com/charbrowser/character.php?char=Athrogate or they could visit your wrapper script at http://mysite.com/wrapped.php?page=character&char=Athrogate.
+You [install](./Installation#installation) the same way as you would for a standard implementation. In fact, the users can simultaneously access the installation directy, with its native header and footer, while also being able to visit your wrapper script. E.G., they could visit this character from either of these URLS:
+
+http://mysite.com/charbrowser/character.php?char=Athrogate
+
+http://mysite.com/wrapped.php?page=character&char=Athrogate
 
 ### Links
 
