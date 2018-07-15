@@ -61,7 +61,7 @@ Above and below the include of the charbrowser index.php script you should imple
 
 ## Example
 
-This is a phpbb implementation. The opening section prints the PHPBB header. The middle sets up the charbrowser variables and then includes the index script. The closing prints the PHPBB footer. 
+This example is a phpbb implementation. The opening section prints the PHPBB header. The middle sets up the charbrowser variables and then includes the index script. The closing prints the PHPBB footer. 
 
 In this example charbrowser would be installed at http://mysite.com/charbrowser/ and the below script would be in the forum root: http://mysite.com/cb_wrapper.php
 
