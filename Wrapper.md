@@ -39,7 +39,7 @@ With this functionality you can now create your own PHP script, in another direc
 
 ### CSS/Image locator
 
-The front end HTML needs to be able to locate the project files so it can load the images and css from the charbrowser directory. A relative URL cannot work because it can be predicted where your wrapper script is in relation to the charbrowser install. Because of this you need to set charbrowser_root_url with the root URL to your charbrowser installation:
+The front end HTML needs to be able to locate the project files so it can load the images and css from the charbrowser directory. CharBrowser can't do this automatically because it can't determine where your wrapper script is in relation to the CharBrowser install. Because of this you need to set charbrowser_root_url with the root URL to your charbrowser installation:
 
 	$charbrowser_root_url = "http://mysite.com/charbrowser/";
 
