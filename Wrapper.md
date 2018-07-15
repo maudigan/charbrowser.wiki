@@ -2,13 +2,20 @@
 
 You can embed the Character Browser into your existing site or forums. You'll need to be familiar with PHP in order to do so. The rest of this article assumes you are knowledgeable of php.
 
-_Note: This is still under development so you will almost certainly run into some issues. You're merging CharBrowser's php, html, css and javascript with your own pages code, so collisions are very likely to happen. Some of those collisions might require alteration to your site, or to CharBrowser. As they occur please let me know by posting [here](http://mqemulator.net/forum2/viewforum.php?f=20)._
+_Note: This is still under development so you'll possibly run into some issues. You're merging CharBrowser's php, html, css and javascript with your own pages code, so naming collisions are very likely to happen. Some of those collisions might require alteration to your site, or to CharBrowser. As they occur please let me know by posting [here](http://mqemulator.net/forum2/viewforum.php?f=20)._
 
 ## Example
 
 This is the demo charbrowser wrapped in the MQEmulator.net header/footer.
 
-![](http://mqemulator.net/images/wrapped.png)
+<p align="center">
+   <b>
+      <a href='http://mqemulator.net/wrapped.php?page=character&char=Athrogate'>
+         View Demo<br><br>
+         <img src='http://mqemulator.net/images/wrapped.png'>
+      </a>
+   </b>
+</p>
 
 ## Implementation
 
