@@ -43,6 +43,11 @@ Now modify it with your database name, host, username and password, respectively
 
 * Create a quest NPC to allow users to show/hide their character profile. By default users can show/hide their profile with role playing and anonymous, but there is a more user friendly quest system. This is detailed in the [User Permissions Section](./User-Permissions#publicprivate-settings-recommended).
 
+### Optionaly Embedd Into Your Site
+
+You can embed CharBrowser into forums or whatever your site happens to be. This is still in development. More information 
+[here](./Wrapper#wrapper).
+
 ## Updating
 
 Updating the tool is typically a single step that’s easily automated. You just do a git to the target directory, or paste the new files over the old files. The config file from GitHub will have a .template extension so it won't overwrite your customized config.php. 
