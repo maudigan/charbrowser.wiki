@@ -31,3 +31,13 @@ CharBrowser is a character viewer for EQ Emulator. Once [installed](./Installati
       </a>
    </b>
 </p>
+
+## [Wrapped Demonstration](./Wrapper#Wrapper)
+<p align="center">
+   <b>
+      <a href='http://mqemulator.net/wrapped.php?page=character&char=Athrogate'>
+         View Demo<br><br>
+         <img src='http://mqemulator.net/images/wrapped.png'>
+      </a>
+   </b>
+</p>
