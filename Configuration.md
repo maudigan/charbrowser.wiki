@@ -21,6 +21,13 @@ These govern the graphic title on the index.php page, and the page title itself.
 	$mytitle      =    "Character Browser"; 
 	$subtitle     =    " • Be Nosey";
 
+## API Settings
+You can request any page in the charbrowser as JSON data. It is not raw data; it is the same calculated data displayed when you view the page as HTML. To access the JSON data include an "api" GET parameter. It does not need to hold value. It just needs to be set, E.G. http://mysite.com/charbrowser/character.php?char=Athrogate&api
+
+If this setting is not present it behaves as if it is disabled.
+
+	$api_enabled = false;
+
 ## Graphic Title Settings
 The following 5 settings are for the graphic title image(title.php) displayed on index.php. If you have freetype installed you use a fontname from the ./fonts directory. If you dont have freetype installed, use a fontname from the ./fontsold directory. Don't include the file extension. Contact your system admin or use php_info() to find out if you have freetype. If you don't have freetype fontsize will not be changable.                                     **
 
