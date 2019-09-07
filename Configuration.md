@@ -38,7 +38,7 @@ The following 5 settings are for the graphic title image(title.php) displayed on
 	$titlefontsize =    "45";
 
 ## Item Stats View
-The following setting determines what the item stats look like when you inspect an item. If you set this to 0 it will use the legaxy everyquest style. If you set this to 1 all the stats are displayed in a list, this works well on servers with complext items.
+The following setting determines what the item stats look like when you inspect an item. If you set this to 0 it will use the legacy EverQuest style. If you set this to 1 all the stats are displayed in a list, this works well on servers with complex items.
 
 	$itemstatsdisplay = 0;  
 
