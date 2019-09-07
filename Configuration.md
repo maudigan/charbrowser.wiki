@@ -29,13 +29,18 @@ If this setting is not present it behaves as if it is disabled.
 	$api_enabled = false;
 
 ## Graphic Title Settings
-The following 5 settings are for the graphic title image(title.php) displayed on index.php. If you have freetype installed you use a fontname from the ./fonts directory. If you dont have freetype installed, use a fontname from the ./fontsold directory. Don't include the file extension. Contact your system admin or use php_info() to find out if you have freetype. If you don't have freetype fontsize will not be changable.                                     **
+The following 5 settings are for the graphic title image(title.php) displayed on index.php. If you have freetype installed you use a fontname from the ./fonts directory. If you dont have freetype installed, use a fontname from the ./fontsold directory. Don't include the file extension. Contact your system admin or use php_info() to find out if you have freetype. If you don't have freetype fontsize will not be changable.                                     
 
 	$titlefont     =    "colchester";  
 	$titlefontR    =    "35";
 	$titlefontG    =    "35";
 	$titlefontB    =    "1"; 
 	$titlefontsize =    "45";
+
+## Item Stats View
+The following setting determines what the item stats look like when you inspect an item. If you set this to 0 it will use the legaxy everyquest style. If you set this to 1 all the stats are displayed in a list, this works well on servers with complext items.
+
+	$itemstatsdisplay = 0;  
 
 ## Character Mover Settings
 The character mover allows a user to basically teleport their character to a safe spot you have defined. This is used for convenience and for stuck characters. They must be logged out to use this. 
