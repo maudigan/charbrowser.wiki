@@ -17,7 +17,7 @@ _Note: Databases other than MySQL are possible but it will require customzation 
 
 * Download the CharBrowser project and place the files in this new directory, e.g, _MySite.com/CharBrowser/index.php_.
 
-* Rename the _./include/config.template_ file to _./include/config.php._ This is the file that permits you to tell CharBrowser how to connect to your database. 
+* Rename the _./include/config.template_ file to _./include/config.php._ This is the file that permits you to tell CharBrowser how to connect to your database. It starts with a .template extension so when you paste a new build over your previous install it won’t overwrite your .php copy. That said you should always review the new .template copy for new settings and changes. 
 
 * Edit _./include/config.php._ and find this section:
 
