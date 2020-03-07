@@ -42,6 +42,11 @@ The following setting determines what the item stats look like when you inspect 
 
 	$itemstatsdisplay = 0;  
 
+## Soft Deleted Characters
+A character can be deleted by setting his deleted_at column in the peq database with a timestamp. If you set this value to 0 those characters will not be displayed in magelo--they'll not exist basically. If you set this value to 1, the character will show up in search with "DELETED" by their name, and their profile will be viewable but will also have "DELETED".
+
+	$showsoftdelete = 0;  
+
 ## Character Mover Settings
 The character mover allows a user to basically teleport their character to a safe spot you have defined. This is used for convenience and for stuck characters. They must be logged out to use this. 
 
