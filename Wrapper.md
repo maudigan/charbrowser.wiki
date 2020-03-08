@@ -55,6 +55,16 @@ You need to inform charbrowser that it is being wrapped using the charbrowser_wr
 
 	$charbrowser_wrapped = true;
 
+### Admin Privs
+
+You can set the following value to true or false to override any permissions in config.php. If its false, it will use the config.php settings. If it is true, it will display all elements of every character. The intent of this is for you to use this variable to inherit your sites admin privledges. So when you wrap you use your sites architecture to grab a true/false for if this is a super user and set this variable equal to that value:
+
+	$charbrowser_is_admin_page = true;
+
+For example, if you are wrapping CharBrowser in your PHPBB installation, you could do something like the following to give admins elevated privs when viewing character:
+
+	$charbrowser_is_admin_page = ( $userdata['user_level'] == ADMIN );
+
 ### Header/Footer
 
 Above and below the include of the charbrowser index.php script you should implement your own sites header and footer. See the full example below.
@@ -97,6 +107,16 @@ In this example charbrowser would be installed at http://mysite.com/charbrowser/
 	//flag to let charbrowser know that it's being wrapped
 	//in a forum or other structure's header/footer
 	$charbrowser_wrapped = true;
+
+	//if this page is only viewable by an admin you can set
+	//this value to true, which will override all the display
+	//permissions in config.php. This effectively makes charbrowser
+	//inherit your sites account permissions. You could even modulate
+	//value with a conditional val. For example if your site has a 
+	//fuction IsAdmin() that returns a true/false for if the
+	//current user is an admin, you could do:
+	//$charbrowser_is_admin_page = IsAdmin();
+	$charbrowser_is_admin_page = false;
 
 	//fire off the rendering of charbrowser using the relative
 	//path to the charbrowser's index.php 
